@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زندگینامه فیزیکدانان | اینشتین، نیوتن، تسلا، ماری کوری | آکادمی فیزیک</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .top-bar {
+            background-color: #1e3c5c;
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contact-info span {
+            margin-left: 20px;
+        }
+
+        .contact-info i {
+            margin-left: 5px;
+        }
+
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .social-icons a:hover {
+            opacity: 0.8;
+        }
+
+        .main-header {
+            background: linear-gradient(135deg, #2a4b7c 0%, #1e3c5c 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 2.2rem;
+            font-weight: 300;
+            margin-bottom: 5px;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .logo a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .search-box {
+            display: flex;
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            width: 300px;
+        }
+
+        .search-box input {
+            flex: 1;
+            border: none;
+            padding: 10px 15px;
+            outline: none;
+            font-size: 0.95rem;
+        }
+
+        .search-box button {
+            background: #ffb74d;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .search-box button:hover {
+            background: #ffa726;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: #1e3c5c;
+            border-bottom-color: #ffb74d;
+            background-color: #f5f5f5;
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><circle cx="20" cy="20" r="2" fill="white"/><circle cx="80" cy="30" r="2" fill="white"/><circle cx="50" cy="60" r="2" fill="white"/><circle cx="30" cy="80" r="2" fill="white"/><circle cx="70" cy="70" r="2" fill="white"/><path d="M30 30 L70 70 M70 30 L30 70" stroke="white" stroke-width="1"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .page-header p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        .breadcrumb {
+            margin-top: 20px;
+        }
+
+        .breadcrumb a {
+            color: #ffb74d;
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            color: white;
+            margin: 0 10px;
+        }
+
+        /* Biographies Section */
+        .biographies-section {
+            padding: 60px 0;
+        }
+
+        .bio-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 60px;
+            transition: transform 0.3s;
+        }
+
+        .bio-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .bio-header {
+            background: linear-gradient(135deg, #1e3c5c 0%, #2a4b7c 100%);
+            color: white;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .bio-icon {
+            width: 120px;
+            height: 120px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid #ffb74d;
+        }
+
+        .bio-icon i {
+            font-size: 4rem;
+            color: #ffb74d;
+        }
+
+        .bio-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .bio-title .lifespan {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            color: #ffb74d;
+        }
+
+        .bio-title .nationality {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 20px;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        .bio-content {
+            padding: 40px;
+        }
+
+        .bio-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        .bio-main {
+            color: #333;
+        }
+
+        .bio-main h3 {
+            color: #1e3c5c;
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffb74d;
+        }
+
+        .bio-main h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .bio-main p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .bio-sidebar {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            height: fit-content;
+        }
+
+        .info-box {
+            margin-bottom: 25px;
+        }
+
+        .info-box h4 {
+            color: #1e3c5c;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-box h4 i {
+            color: #ffb74d;
+        }
+
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            margin-bottom: 10px;
+            padding-right: 20px;
+            position: relative;
+        }
+
+        .info-list li::before {
+            content: "•";
+            color: #ffb74d;
+            font-weight: bold;
+            position: absolute;
+            right: 0;
+        }
+
+        .achievement-box {
+            background: linear-gradient(135deg, #1e3c5c, #2a4b7c);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .achievement-box i {
+            color: #ffb74d;
+            margin-left: 10px;
+        }
+
+        .quote-box {
+            background: #f0f4f8;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid #ffb74d;
+            margin: 20px 0;
+            font-style: italic;
+            position: relative;
+        }
+
+        .quote-box i {
+            color: #ffb74d;
+            font-size: 1.5rem;
+            opacity: 0.5;
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+        }
+
+        .timeline-mini {
+            margin: 20px 0;
+        }
+
+        .timeline-item-mini {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .timeline-year-mini {
+            min-width: 80px;
+            font-weight: bold;
+            color: #ffb74d;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a1a2a;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-section h4::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 2px;
+            background: #ffb74d;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section ul li a {
+            color: #b0bec5;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            color: white;
+        }
+
+        .footer-section p {
+            color: #b0bec5;
+            margin-bottom: 10px;
+        }
+
+        .footer-section i {
+            margin-left: 10px;
+            color: #ffb74d;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #b0bec5;
+            font-size: 0.9rem;
+        }
+
+        /* Quick Navigation */
+        .quick-nav {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 80px;
+            z-index: 99;
+        }
+
+        .quick-nav h3 {
+            color: #1e3c5c;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .quick-nav-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .quick-nav-link {
+            padding: 8px 20px;
+            background: #f0f4f8;
+            border-radius: 25px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .quick-nav-link:hover {
+            background: #1e3c5c;
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                margin-bottom: 15px;
+            }
+
+            .search-box {
+                width: 100%;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .bio-header {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px;
+            }
+
+            .bio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .quick-nav-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> </span>
+                <span><i class="fas fa-envelope"></i> </span>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" style="color: white;">
+                    <h1>آکادمی فیزیک</h1>
+                    <p>دانش بنیادین هستی</p>
+                </a>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="جستجو در زندگینامه‌ها...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">صفحه اصلی</a></li>
+                <li><a href="physics-classical.html">فیزیک کلاسیک</a></li>
+                <li><a href="physics-modern.html">فیزیک مدرن</a></li>
+                <li><a href="scientists.html">فیزیکدانان</a></li>
+                <li><a href="#" class="active">زندگینامه‌ها</a></li>
+                <li><a href="#">مقالات</a></li>
+                <li><a href="#">تماس با ما</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>زندگینامه فیزیکدانان</h1>
+            <p>مروری بر زندگی، دستاوردها و میراث جاودان چهار غول دنیای فیزیک</p>
+            <div class="breadcrumb">
+                <a href="index.html">صفحه اصلی</a>
+                <span>></span>
+                <a href="scientists.html">فیزیکدانان</a>
+                <span>></span>
+                <span>زندگینامه‌ها</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <div class="container">
+        <div class="quick-nav">
+            <h3><i class="fas fa-arrow-down" style="color: #ffb74d; margin-left: 10px;"></i>پرش به زندگینامه:</h3>
+            <div class="quick-nav-links">
+                <a href="#einstein" class="quick-nav-link"><i class="fas fa-user-astronaut"></i> آلبرت اینشتین</a>
+                <a href="#newton" class="quick-nav-link"><i class="fas fa-user-graduate"></i> آیزاک نیوتن</a>
+                <a href="#tesla" class="quick-nav-link"><i class="fas fa-user-tie"></i> نیکولا تسلا</a>
+                <a href="#curie" class="quick-nav-link"><i class="fas fa-user-nurse"></i> ماری کوری</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biographies Section -->
+    <section class="biographies-section">
+        <div class="container">
+            <!-- Albert Einstein -->
+            <div class="bio-card" id="einstein">
+                <div class="bio-header">
+                    <div class="bio-icon">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="bio-title">
+                        <h2>آلبرت اینشتین</h2>
+                        <div class="lifespan">۱۸۷۹ - ۱۹۵۵</div>
+                        <span class="nationality"><i class="fas fa-map-marker-alt"></i> آلمانی، سوئیسی، آمریکایی</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <div class="bio-grid">
+                        <div class="bio-main">
+                            <h3><i class="fas fa-child"></i> دوران کودکی و جوانی</h3>
+                            <p>آلبرت اینشتین در ۱۴ مارس ۱۸۷۹ در شهر اولم آلمان در یک خانواده یهودی به دنیا آمد. پدرش هرمان اینشتین یک تاجر بود و مادرش پائولین کوچ. در کودکی، رشد گفتاری او کند بود و تا ۳ سالگی به خوبی صحبت نمی‌کرد، اما کنجکاوی عمیقی نسبت به طبیعت نشان می‌داد.</p>
+                            <p>در ۵ سالگی، پدرش یک قطب‌نما به او نشان داد و اینشتین از اینکه سوزن همیشه به سمت شمال اشاره می‌کرد، شگفت‌زده شد. این تجربه تأثیر عمیقی بر او گذاشت و جرقه علاقه او به نیروهای نامرئی طبیعت را زد. او در مدرسه عملکرد متوسطی داشت و با روش‌های خشک آموزشی مخالف بود.</p>
+                            
+                            <h3><i class="fas fa-graduation-cap"></i> تحصیلات و سال‌های آغازین</h3>
+                            <p>اینشتین در ۱۷ سالگی وارد دانشگاه پلی‌تکنیک زوریخ شد. در دوران دانشجویی، بیش از آنکه به کلاس‌ها توجه کند، به مطالعه شخصی آثار فیزیکدانان بزرگ می‌پرداخت. پس از فارغ‌التحصیلی در سال ۱۹۰۰، به دلیل روحیه مستقل و انتقادی، نتوانست جایگاه دانشگاهی پیدا کند و نهایتاً در اداره ثبت اختراعات برن مشغول به کار شد.</p>
+                            <p>همین شغل ساده به او فرصت داد تا به تفکر عمیق درباره مسائل فیزیک بپردازد. سال ۱۹۰۵ را "سال معجزه‌آسای" اینشتین می‌نامند؛ زیرا در این سال چهار مقاله انقلابی منتشر کرد که هر کدام مسیر فیزیک را تغییر دادند.</p>
+                            
+                            <h3><i class="fas fa-star"></i> دستاوردهای علمی</h3>
+                            <p><strong>نسبیت خاص (۱۹۰۵):</strong> این نظریه با دو اصل بنیادی، درک ما از فضا و زمان را دگرگون کرد: ۱) قوانین فیزیک در تمام دستگاه‌های لخت یکسان‌اند ۲) سرعت نور در خلأ برای تمام ناظرین یکسان است. نتیجه معروف این نظریه، هم‌ارزی جرم و انرژی (E=mc²) بود.</p>
+                            <p><strong>اثر فوتوالکتریک (۱۹۰۵):</strong> اینشتین نشان داد نور از بسته‌های گسسته انرژی (فوتون) تشکیل شده است. این کشف برای او جایزه نوبل فیزیک در سال ۱۹۲۱ را به ارمغان آورد.</p>
+                            <p><strong>نسبیت عام (۱۹۱۵):</strong> تعمیم نظریه نسبیت به دستگاه‌های شتابدار که گرانش را به عنوان خمیدگی فضا-زمان توصیف می‌کند. در سال ۱۹۱۹، خورشیدگرفتگی نظریه او را تأیید کرد و اینشتین را به شهرت جهانی رساند.</p>
+                            
+                            <h3><i class="fas fa-heart"></i> زندگی شخصی</h3>
+                            <p>اینشتین در سال ۱۹۰۳ با میلوا ماریچ، ریاضیدان صرب‌تبار ازدواج کرد و صاحب دو پسر به نام‌های هانس آلبرت و ادوارد شد. این ازدواج در سال ۱۹۱۹ به طلاق انجامید و او با پسرعمویش السا ازدواج کرد. او در سال ۱۹۳۳ به دلیل ظهور نازیسم به آمریکا مهاجرت کرد و در پرینستون مشغول به کار شد.</p>
+                            
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"تخیل مهم‌تر از دانش است. زیرا دانش محدود است، اما تخیل همه جهان را در بر می‌گیرد."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- آلبرت اینشتین</p>
+                            </div>
+
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"دو چیز بی‌نهایت است: جهان و حماقت بشر. اما از بی‌نهایت بودن جهان مطمئن نیستم!"</p>
+                                <p style="margin-top: 10px; font-style: normal;">- آلبرت اینشتین</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-sidebar">
+                            <div class="info-box">
+                                <h4><i class="fas fa-calendar-alt"></i> وقایع مهم زندگی</h4>
+                                <div class="timeline-mini">
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۷۹</div>
+                                        <div>تولد در اولم آلمان</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۶</div>
+                                        <div>ورود به دانشگاه پلی‌تکنیک زوریخ</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۰۵</div>
+                                        <div>سال معجزه‌آسا - انتشار ۴ مقاله انقلابی</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۱۵</div>
+                                        <div>کامل کردن نظریه نسبیت عام</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۲۱</div>
+                                        <div>دریافت جایزه نوبل فیزیک</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۳۳</div>
+                                        <div>مهاجرت به آمریکا</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۵۵</div>
+                                        <div>درگذشت در پرینستون</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-trophy"></i> افتخارات و جوایز</h4>
+                                <ul class="info-list">
+                                    <li>جایزه نوبل فیزیک (۱۹۲۱)</li>
+                                    <li>مدال کاپلی (۱۹۲۵)</li>
+                                    <li>مدال طلای انجمن سلطنتی اخترشناسان (۱۹۲۶)</li>
+                                    <li>مدال ماکس پلانک (۱۹۲۹)</li>
+                                    <li>شخصیت قرن مجله تایم (۱۹۹۹)</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-flask"></i> مهم‌ترین کشفیات</h4>
+                                <ul class="info-list">
+                                    <li>نسبیت خاص (۱۹۰۵)</li>
+                                    <li>نسبیت عام (۱۹۱۵)</li>
+                                    <li>اثر فوتوالکتریک</li>
+                                    <li>هم‌ارزی جرم و انرژی (E=mc²)</li>
+                                    <li>آمار بوز-اینشتین</li>
+                                    <li>چگالش بوز-اینشتین</li>
+                                </ul>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-microscope"></i>
+                                <strong>اثر فوتوالکتریک:</strong>
+                                <p style="margin-top: 10px;">نشان داد نور از فوتون‌هایی با انرژی گسسته تشکیل شده است. این کشف پایه‌های مکانیک کوانتومی را مستحکم کرد.</p>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-clock"></i>
+                                <strong>نسبیت:</strong>
+                                <p style="margin-top: 10px;">نشان داد زمان و فضا مطلق نیستند و با سرعت و گرانش تغییر می‌کنند. این نظریه درک ما از جهان را متحول کرد.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Isaac Newton -->
+            <div class="bio-card" id="newton">
+                <div class="bio-header">
+                    <div class="bio-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="bio-title">
+                        <h2>آیزاک نیوتن</h2>
+                        <div class="lifespan">۱۶۴۳ - ۱۷۲۷</div>
+                        <span class="nationality"><i class="fas fa-map-marker-alt"></i> انگلیسی</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <div class="bio-grid">
+                        <div class="bio-main">
+                            <h3><i class="fas fa-child"></i> دوران کودکی</h3>
+                            <p>آیزاک نیوتن در ۴ ژانویه ۱۶۴۳ در روستای وولستورپ، لینکلن‌شر انگلستان به دنیا آمد. پدرش که او نیز آیزاک نیوتن نام داشت، سه ماه قبل از تولد او درگذشت. وقتی نیوتن تنها سه سال داشت، مادرش دوباره ازدواج کرد و او را نزد مادربزرگش گذاشت. این اتفاق باعث شد نیوتن کودکی سختی را سپری کند و بعدها در بزرگسالی روابط عاطفی دشواری داشت.</p>
+                            <p>او در مدرسه علاقه‌ای به درس نشان نمی‌داد و بیشتر وقت خود را به ساخت ماکت‌ها و مکانیسم‌های مکانیکی مانند آسیاب بادی و ساعت آبی اختصاص می‌داد. مادرش می‌خواست او کشاورز شود، اما نیوتن از این کار متنفر بود. عمویش و مدیر مدرسه متوجه استعداد او شدند و او را به ادامه تحصیل تشویق کردند.</p>
+                            
+                            <h3><i class="fas fa-graduation-cap"></i> تحصیلات در کمبریج</h3>
+                            <p>نیوتن در سال ۱۶۶۱ وارد کالج ترینیتی دانشگاه کمبریج شد. در آن زمان، فلسفه طبیعی (فیزیک) بر اساس آموزه‌های ارسطو تدریس می‌شد، اما نیوتن به آثار فیلسوفان جدید مانند دکارت، گالیله و کپلر علاقه داشت. او در دوران تحصیل، به مطالعه عمیق ریاضیات و فلسفه طبیعی پرداخت.</p>
+                            <p>در سال ۱۶۶۵، دانشگاه کمبریج به دلیل شیوع طاعون تعطیل شد و نیوتن به زادگاهش بازگشت. دو سال بعد را "سال‌های طاعون" یا "سال‌های شگفت‌انگیز" می‌نامند؛ زیرا در این دوره، نیوتن پایه‌های حسابان، قوانین حرکت و قانون جهانی گرانش را بنا نهاد. او در این باره می‌گوید: "من در اوج توانایی خلاقه خود بودم و بیش از هر زمان دیگری به ریاضیات و فلسفه می‌اندیشیدم."</p>
+                            
+                            <h3><i class="fas fa-star"></i> دستاوردهای علمی</h3>
+                            <p><strong>قوانین سه‌گانه حرکت (۱۶۸۷):</strong> نیوتن در کتاب "اصول ریاضی فلسفه طبیعی" (Principia) سه قانون بنیادی حرکت را منتشر کرد: ۱) قانون لختی ۲) قانون نیرو و شتاب (F=ma) ۳) قانون عمل و عکس‌العمل. این قوانین پایه‌های مکانیک کلاسیک را تشکیل می‌دهند.</p>
+                            <p><strong>قانون جهانی گرانش:</strong> نیوتن نشان داد که هر دو جسم در جهان یکدیگر را با نیرویی که با حاصلضرب جرم‌هایشان نسبت مستقیم و با مجذور فاصله‌شان نسبت وارون دارد، جذب می‌کنند. این قانون توانست حرکت سیارات، ماه و سقوط اجسام را در یک چارچوب واحد توضیح دهد.</p>
+                            <p><strong>حساب دیفرانسیل و انتگرال:</strong> نیوتن به طور مستقل از لایب‌نیتس، حسابان را برای توصیف پدیده‌های پیوسته و تغییرات ایجاد کرد. این ابزار ریاضی برای فیزیک ضروری است.</p>
+                            <p><strong>اپتیک:</strong> نیوتن با آزمایش منشور نشان داد نور سفید از ترکیب رنگ‌های مختلف تشکیل شده است. او همچنین تلسکوپ بازتابی را اختراع کرد که تصاویر واضح‌تری نسبت به تلسکوپ‌های شکستی داشت.</p>
+                            
+                            <h3><i class="fas fa-heart"></i> زندگی شخصی</h3>
+                            <p>نیوتن هرگز ازدواج نکرد و زندگی انزواطلبی داشت. او روابط نزدیک چندانی نداشت و بیشتر وقت خود را صرف پژوهش می‌کرد. در سال‌های پایانی عمر، به مطالعه کیمیاگری و الهیات نیز پرداخت. او در ۳۱ مارس ۱۷۲۷ درگذشت و در کلیسای وست‌مینستر به خاک سپرده شد.</p>
+                            
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"آنچه می‌دانیم یک قطره است، آنچه نمی‌دانیم اقیانوسی بیکران است."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- آیزاک نیوتن</p>
+                            </div>
+
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"اگر من دورتر دیده‌ام، به این دلیل است که بر شانه‌های غول‌ها ایستاده‌ام."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- آیزاک نیوتن</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-sidebar">
+                            <div class="info-box">
+                                <h4><i class="fas fa-calendar-alt"></i> وقایع مهم زندگی</h4>
+                                <div class="timeline-mini">
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۶۴۳</div>
+                                        <div>تولد در وولستورپ، انگلستان</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۶۶۱</div>
+                                        <div>ورود به کالج ترینیتی، کمبریج</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۶۶۵-۶۶</div>
+                                        <div>سال‌های طاعون - کشفیات بزرگ</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۶۶۸</div>
+                                        <div>اختراع تلسکوپ بازتابی</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۶۸۷</div>
+                                        <div>انتشار کتاب "پرینسیپیا"</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۷۰۳</div>
+                                        <div>رئیس انجمن سلطنتی شد</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۷۲۷</div>
+                                        <div>درگذشت در لندن</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-trophy"></i> افتخارات و جوایز</h4>
+                                <ul class="info-list">
+                                    <li>عضویت در انجمن سلطنتی (۱۶۷۲)</li>
+                                    <li>رئیس انجمن سلطنتی (۱۷۰۳-۱۷۲۷)</li>
+                                    <li>لقب "سِر" از سوی ملکه آن (۱۷۰۵)</li>
+                                    <li>نماینده مجلس انگلستان</li>
+                                    <li>دفن در کلیسای وست‌مینستر</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-flask"></i> مهم‌ترین کشفیات</h4>
+                                <ul class="info-list">
+                                    <li>قوانین سه‌گانه حرکت</li>
+                                    <li>قانون جهانی گرانش</li>
+                                    <li>حساب دیفرانسیل و انتگرال</li>
+                                    <li>ماهیت نور و رنگ‌ها</li>
+                                    <li>تلسکوپ بازتابی</li>
+                                    <li>قوانین حرکت سیارات</li>
+                                </ul>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-apple-alt"></i>
+                                <strong>داستان سیب:</strong>
+                                <p style="margin-top: 10px;">داستان معروف سقوط سیب از درخت و الهام گرفتن نیوتن برای قانون گرانش، اگرچه ساده‌سازی شده، اما واقعیت دارد. دوست نیوتن نوشته که او با دیدن سقوط سیب به فکر نیروی گرانش افتاد.</p>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-book"></i>
+                                <strong>پرینسیپیا:</strong>
+                                <p style="margin-top: 10px;">کتاب "اصول ریاضی فلسفه طبیعی" یکی از مهم‌ترین کتب علمی تاریخ است که پایه‌های فیزیک کلاسیک را بنا نهاد.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nikola Tesla -->
+            <div class="bio-card" id="tesla">
+                <div class="bio-header">
+                    <div class="bio-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="bio-title">
+                        <h2>نیکولا تسلا</h2>
+                        <div class="lifespan">۱۸۵۶ - ۱۹۴۳</div>
+                        <span class="nationality"><i class="fas fa-map-marker-alt"></i> صرب-آمریکایی</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <div class="bio-grid">
+                        <div class="bio-main">
+                            <h3><i class="fas fa-child"></i> دوران کودکی</h3>
+                            <p>نیکولا تسلا در ۱۰ ژوئیه ۱۸۵۶ در دهکده اسمیلیان (امروزه در کرواسی) در یک خانواده صرب به دنیا آمد. پدرش میلوتین تسلا کشیش ارتدوکس بود و مادرش جورجینا تسلا مخترع آماتور بود که وسایل مکانیکی خانگی می‌ساخت. تسلا استعداد فنی خود را از مادرش به ارث برد.</p>
+                            <p>او در کودکی قدرت تخیل فوق‌العاده‌ای داشت و بعدها از آن برای طراحی اختراعاتش استفاده کرد. او می‌گفت: "من نیازی به مدل، طراحی یا آزمایش ندارم. می‌توانم اختراعم را در ذهنم ببینم و اجرا کنم." او همچنین حافظه عکاسی داشت و می‌توانست کتاب‌ها را کامل به خاطر بسپارد.</p>
+                            
+                            <h3><i class="fas fa-graduation-cap"></i> تحصیلات و مهاجرت</h3>
+                            <p>تسلا در دانشگاه فنی گراتس اتریش تحصیل کرد و در آنجا به الکتریسیته علاقه‌مند شد. او در دانشگاه با ژنراتورهای جریان مستقیم (DC) کار می‌کرد و به این نتیجه رسید که جریان متناوب (AC) کارآمدتر است. استادانش این ایده را غیرعملی می‌دانستند، اما تسلا مصمم به اثبات آن بود.</p>
+                            <p>پس از مدتی کار در شرکت‌های مختلف اروپا، در سال ۱۸۸۴ به آمریکا مهاجرت کرد و با توماس ادیسون مشغول به کار شد. اما به دلیل اختلاف نظر بر سر جریان متناوب و مستقیم، از ادیسون جدا شد و مدتی را به کارگری گذراند تا بتواند آزمایشگاه خود را راه‌اندازی کند.</p>
+                            
+                            <h3><i class="fas fa-star"></i> دستاوردهای علمی</h3>
+                            <p><strong>سیستم جریان متناوب (AC):</strong> تسلا سیستم جریان متناوب را توسعه داد که امکان انتقال برق در مسافت‌های طولانی را فراهم می‌کرد. او موتور القایی و سیستم چندفازی را اختراع کرد که پایه‌های صنعت برق مدرن را بنا نهاد.</p>
+                            <p><strong>جنگ جریان‌ها:</strong> تسلا با حمایت جورج وستینگهاوس، در مقابل ادیسون که طرفدار جریان مستقیم بود، پیروز شد و سیستم AC به استاندارد جهانی تبدیل شد.</p>
+                            <p><strong>سیم‌پیچ تسلا (۱۸۹۱):</strong> این مدار رزونانسی برای تولید ولتاژهای بسیار بالا و فرکانس‌های بالا طراحی شد و پایه‌های فناوری رادیو را بنا نهاد.</p>
+                            <p><strong>انتقال بی‌سیم انرژی:</strong> تسلا رویای انتقال بی‌سیم برق را در سر داشت و آزمایش‌هایی در این زمینه انجام داد. او برج واردنکلیف را برای این منظور ساخت.</p>
+                            <p><strong>اختراعات دیگر:</strong> تسلا بیش از ۳۰۰ اختراع ثبت شده دارد، از جمله: رادیو (به طور مستقل از مارکونی)، لامپ‌های نئون، موتورهای الکتریکی، توربین تسلا، و سیستم‌های ناوبری.</p>
+                            
+                            <h3><i class="fas fa-heart"></i> زندگی شخصی</h3>
+                            <p>تسلا هرگز ازدواج نکرد و زندگی خود را وقف علم کرد. او عادات عجیبی داشت: هر شب انگشتان پایش را ۱۰۰ بار می‌فشرد، با کبوترها صحبت می‌کرد، و از میکروب‌ها بسیار می‌ترسید. او در سال‌های پایانی عمر در فقر و تنهایی زندگی کرد و در ۷ ژانویه ۱۹۴۳ در هتلی در نیویورک درگذشت.</p>
+                            
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"اگر می‌خواهید اسرار جهان را بیابید، به انرژی، فرکانس و ارتعاش فکر کنید."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- نیکولا تسلا</p>
+                            </div>
+
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"نبوغ ۹۹ درصد فراموشی و ۱ درصد الهام است."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- نیکولا تسلا</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-sidebar">
+                            <div class="info-box">
+                                <h4><i class="fas fa-calendar-alt"></i> وقایع مهم زندگی</h4>
+                                <div class="timeline-mini">
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۵۶</div>
+                                        <div>تولد در اسمیلیان، کرواسی</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۸۴</div>
+                                        <div>مهاجرت به آمریکا</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۸۷</div>
+                                        <div>اختراع موتور القایی</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۱</div>
+                                        <div>اختراع سیم‌پیچ تسلا</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۳</div>
+                                        <div>پیروزی در جنگ جریان‌ها</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۰۱</div>
+                                        <div>ساخت برج واردنکلیف</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۴۳</div>
+                                        <div>درگذشت در نیویورک</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-trophy"></i> افتخارات و جوایز</h4>
+                                <ul class="info-list">
+                                    <li>مدال ادیسون (۱۹۱۶)</li>
+                                    <li>مدال الیوت کرسون (۱۸۹۴)</li>
+                                    <li>دکترای افتخاری دانشگاه‌های متعدد</li>
+                                    <li>نامش در تالار مشاهیر مخترعین (۱۹۷۵)</li>
+                                    <li>یکای تسلا (واحد میدان مغناطیسی)</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-flask"></i> مهم‌ترین اختراعات</h4>
+                                <ul class="info-list">
+                                    <li>سیستم جریان متناوب (AC)</li>
+                                    <li>موتور القایی</li>
+                                    <li>سیم‌پیچ تسلا</li>
+                                    <li>رادیو (گنجایش رزونانسی)</li>
+                                    <li>لامپ‌های نئون</li>
+                                    <li>توربین تسلا</li>
+                                </ul>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-bolt"></i>
+                                <strong>جنگ جریان‌ها:</strong>
+                                <p style="margin-top: 10px;">تسلا با سیستم AC در مقابل ادیسون با سیستم DC پیروز شد و امروز تمام خانه‌های دنیا از برق متناوب استفاده می‌کنند.</p>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-microchip"></i>
+                                <strong>میراث تسلا:</strong>
+                                <p style="margin-top: 10px;">شرکت تسلا موتورز به افتخار او نام‌گذاری شده و اختراعاتش پایه‌های فناوری مدرن را بنا نهاده است.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Marie Curie -->
+            <div class="bio-card" id="curie">
+                <div class="bio-header">
+                    <div class="bio-icon">
+                        <i class="fas fa-user-nurse"></i>
+                    </div>
+                    <div class="bio-title">
+                        <h2>ماری کوری</h2>
+                        <div class="lifespan">۱۸۶۷ - ۱۹۳۴</div>
+                        <span class="nationality"><i class="fas fa-map-marker-alt"></i> لهستانی-فرانسوی</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <div class="bio-grid">
+                        <div class="bio-main">
+                            <h3><i class="fas fa-child"></i> دوران کودکی</h3>
+                            <p>ماریا اسک‌وودوفسکا (ماری کوری) در ۷ نوامبر ۱۸۶۷ در ورشو لهستان به دنیا آمد. او کوچک‌ترین فرزند یک خانواده معلم بود. پدرش ولادیسلاو فیزیک و ریاضی تدریس می‌کرد و مادرش برونیسواوا مدیر یک مدرسه دخترانه بود. لهستان در آن زمان تحت سلطه روسیه بود و آموزش زبان لهستانی ممنوع بود، اما خانواده کوری مخفیانه به کودکان لهستانی آموزش می‌دادند.</p>
+                            <p>ماری در ۱۰ سالگی مادرش را بر اثر بیماری سل از دست داد. این ضربه بزرگی برای او بود، اما به تحصیل خود ادامه داد و با شاگرد اولی از دبیرستان فارغ‌التحصیل شد. به دلیل محدودیت‌های روسیه برای تحصیل زنان، او نتوانست وارد دانشگاه شود.</p>
+                            
+                            <h3><i class="fas fa-graduation-cap"></i> تحصیلات در پاریس</h3>
+                            <p>ماری با خواهرش برونیسواوا قرار گذاشت: ابتدا او کار کند تا خواهرش در پاریس پزشکی بخواند، سپس خواهرش کمک کند تا ماری تحصیل کند. سال‌ها به عنوان معلم خصوصی کار کرد و سرانجام در سال ۱۸۹۱ به پاریس رفت و در دانشگاه سوربن ثبت نام کرد.</p>
+                            <p>در پاریس با فقر و سختی زندگی کرد، اما با عشق به علم درس خواند. در سال ۱۸۹۳ مدرک فیزیک و در ۱۸۹۴ مدرک ریاضیات را با درجه عالی گرفت. در همین دوران با پیر کوری، فیزیکدان برجسته فرانسوی آشنا شد و در سال ۱۸۹۵ با او ازدواج کرد.</p>
+                            
+                            <h3><i class="fas fa-star"></i> دستاوردهای علمی</h3>
+                            <p><strong>کشف رادیواکتیویته:</strong> ماری کوری با الهام از کشف بکرل درباره پرتوهای اورانیوم، پایان‌نامه دکتری خود را به مطالعه این پدیده اختصاص داد. او اصطلاح "رادیواکتیویته" را ابداع کرد.</p>
+                            <p><strong>کشف پولونیوم و رادیوم (۱۸۹۸):</strong> ماری و پیر با پردازش تن‌ها سنگ معدن اورانیوم (بشکندیت)، دو عنصر جدید کشف کردند. پولونیوم را به افتخار زادگاهش نام‌گذاری کرد و رادیوم به دلیل تابش قوی‌اش.</p>
+                            <p><strong>جایزه نوبل فیزیک (۱۹۰۳):</strong> ماری، پیر و هانری بکرل به خاطر کشف رادیواکتیویته، جایزه نوبل فیزیک را دریافت کردند. ماری اولین زنی بود که برنده نوبل شد.</p>
+                            <p><strong>جایزه نوبل شیمی (۱۹۱۱):</strong> ماری کوری پس از مرگ پیر، به خاطر جداسازی رادیوم خالص و مطالعه ترکیبات آن، دومین جایزه نوبل را دریافت کرد. او تنها زنی است که دو نوبل گرفته و تنها کسی که در دو رشته علمی نوبل گرفته است.</p>
+                            <p><strong>ایجاد مؤسسه رادیوم:</strong> او در پاریس و سپس در ورشو مؤسساتی برای تحقیقات پزشکی و فیزیک هسته‌ای تأسیس کرد. در جنگ جهانی اول، دستگاه‌های رادیولوژی سیار (ماشین‌های کوچک) راه‌اندازی کرد تا به درمان سربازان کمک کند.</p>
+                            
+                            <h3><i class="fas fa-heart"></i> زندگی شخصی</h3>
+                            <p>ماری و پیر دو دختر داشتند: ایرن (که بعدها برنده نوبل شیمی شد) و اوا. در سال ۱۹۰۶، پیر در یک حادثه رانندگی درگذشت. ماری که به شدت داغدار بود، جایگاه استادی او را در سوربن پذیرفت و اولین زنی بود که در این دانشگاه تدریس می‌کرد.</p>
+                            <p>او سال‌ها با مواد رادیواکتیو کار کرد و از خطرات آن آگاه نبود. در ۴ ژوئیه ۱۹۳۴ بر اثر کم‌خونی آپلاستیک ناشی از تابش درگذشت. امروزه یادداشت‌های شخصی او هنوز به دلیل رادیواکتیویته در جعبه‌های سربی نگهداری می‌شود.</p>
+                            
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"هیچ چیز در زندگی وجود ندارد که بتوان از آن ترسید، فقط باید آن را درک کرد. اکنون زمان درک بیشتر است تا بتوانیم کمتر بترسیم."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- ماری کوری</p>
+                            </div>
+
+                            <div class="quote-box">
+                                <i class="fas fa-quote-right"></i>
+                                <p>"من از جمله کسانی هستم که معتقدند علم زیبایی عظیم دارد."</p>
+                                <p style="margin-top: 10px; font-style: normal;">- ماری کوری</p>
+                            </div>
+                        </div>
+
+                        <div class="bio-sidebar">
+                            <div class="info-box">
+                                <h4><i class="fas fa-calendar-alt"></i> وقایع مهم زندگی</h4>
+                                <div class="timeline-mini">
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۶۷</div>
+                                        <div>تولد در ورشو، لهستان</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۱</div>
+                                        <div>ورود به دانشگاه سوربن، پاریس</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۵</div>
+                                        <div>ازدواج با پیر کوری</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۸۹۸</div>
+                                        <div>کشف پولونیوم و رادیوم</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۰۳</div>
+                                        <div>نوبل فیزیک (با پیر و بکرل)</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۰۶</div>
+                                        <div>درگذشت پیر کوری</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۱۱</div>
+                                        <div>نوبل شیمی (به تنهایی)</div>
+                                    </div>
+                                    <div class="timeline-item-mini">
+                                        <div class="timeline-year-mini">۱۹۳۴</div>
+                                        <div>درگذشت در فرانسه</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-trophy"></i> افتخارات و جوایز</h4>
+                                <ul class="info-list">
+                                    <li>جایزه نوبل فیزیک (۱۹۰۳)</li>
+                                    <li>جایزه نوبل شیمی (۱۹۱۱)</li>
+                                    <li>مدال دیوی (۱۹۰۳)</li>
+                                    <li>مدال ماتئوچی (۱۹۰۴)</li>
+                                    <li>مدال الیوت کرسون (۱۹۰۹)</li>
+                                    <li>عضویت در فرهنگستان علوم فرانسه</li>
+                                </ul>
+                            </div>
+
+                            <div class="info-box">
+                                <h4><i class="fas fa-flask"></i> مهم‌ترین کشفیات</h4>
+                                <ul class="info-list">
+                                    <li>عنصر پولونیوم</li>
+                                    <li>عنصر رادیوم</li>
+                                    <li>رادیواکتیویته (ابداع اصطلاح)</li>
+                                    <li>جداسازی ایزوتوپ‌های رادیواکتیو</li>
+                                    <li>کاربرد پرتوها در پزشکی</li>
+                                </ul>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-trophy"></i>
+                                <strong>دو جایزه نوبل:</strong>
+                                <p style="margin-top: 10px;">ماری کوری تنها زن برنده دو نوبل و تنها کسی است که در دو رشته علمی (فیزیک و شیمی) نوبل گرفته است.</p>
+                            </div>
+
+                            <div class="achievement-box">
+                                <i class="fas fa-flask"></i>
+                                <strong>میراث علمی:</strong>
+                                <p style="margin-top: 10px;">دخترش ایرن و دامادش فردریک ژولیو نیز برنده نوبل شیمی شدند. خانواده کوری بیشترین نوبل را در تاریخ دارند (۵ نوبل).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>درباره ما</h4>
+                    <p>آکادمی فیزیک با هدف ترویج دانش فیزیک و ایجاد پلی بین مفاهیم پایه‌ای و پیشرفته برای علاقه‌مندان به این علم بنیادین تأسیس شده است.</p>
+                <h1>این سایت توسط محمد جعفر افرازه نوشته شده است</h1>
+                </div>
+                <div class="footer-section">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="index.html">صفحه اصلی</a></li>
+                        <li><a href="physics-classical.html">فیزیک کلاسیک</a></li>
+                        <li><a href="physics-modern.html">فیزیک مدرن</a></li>
+                        <li><a href="scientists.html">فیزیکدانان</a></li>
+                        <li><a href="#">زندگینامه‌ها</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>ارتباط با ما</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> گرمسار</p>
+                    <p><i class="fas fa-phone"></i> telegram ID: @afrazehW</p>
+                    <p><i class="fas fa-envelope"></i> موجود نیست</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>تمامی حقوق برای آکادمی فیزیک محفوظ است &copy; 2026,1404</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
